@@ -35,8 +35,6 @@ It is certified against libevent2 version 2.0.21-stable, for the following platf
   - Debian 6
 - Windows
   - Windows 7
+[Getting Started](Getting Started)
 
-<div className="text-center">
-<a className="button primary" href="(/Getting-Started)">GET STARTED</a>
-</div>
 
