@@ -2,14 +2,14 @@
 # Getting Started
 
 :::caution
-Aerospike deprecated our C libevent Client Library. Please use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models.
+Aerospike deprecated our C libevent Client Library. Use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models.
 :::
 
 ## Build Client
 
 Download and build the Aerospike libevent client library. The download package includes source code, header files, example files, and other resources.
 
-#### [Build libevent Client Library](/client/libevent/build/overview)
+#### [Build libevent Client Library](/build/overview)
 
 ---
 
