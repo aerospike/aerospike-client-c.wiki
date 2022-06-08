@@ -37,6 +37,6 @@ It is certified against libevent2 version 2.0.21-stable, for the following platf
   - Windows 7
 
 <div className="text-center">
-<a className="button primary" href="(https://github.com/citrusleaf/developer-hub/wiki/Getting-Started)">GET STARTED</a>
+<a className="button primary" href="(/Getting-Started)">GET STARTED</a>
 </div>
 
