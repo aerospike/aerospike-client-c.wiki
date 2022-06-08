@@ -36,6 +36,6 @@ It is certified against libevent2 version 2.0.21-stable, for the following platf
 - Windows
   - Windows 7
 
-#### [Getting Started](https://aerospike.com/enterprise/download/server)
+#### [Getting Started](https://github.com/aerospike/aerospike-client-c/wiki/Getting-Started)
 
 
