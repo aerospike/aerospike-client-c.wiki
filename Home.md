@@ -35,6 +35,7 @@ It is certified against libevent2 version 2.0.21-stable, for the following platf
   - Debian 6
 - Windows
   - Windows 7
-[Install the Aerospike server.](https://aerospike.com/enterprise/download/server)
+
+#### [Install the Aerospike server.](https://aerospike.com/enterprise/download/server)
 
 
