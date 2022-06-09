@@ -1,7 +1,16 @@
-* [Libevent Client](https://github.com/aerospike/aerospike-client-c/wiki)
-* [Getting Started](https://github.com/citrusleaf/developer-hub/wiki/Getting-Started)
-* Build
-  * Build on Red Hat/CentOS
-  * Build on Debian/Ubuntu
-  * Build on Windows
-Usage 
+[Libevent Client](https://github.com/aerospike/aerospike-client-c/wiki)
+[Getting Started](https://github.com/aerospike/aerospike-client-c/wiki/Getting-Started)
+[Build](https://github.com/aerospike/aerospike-client-c/wiki/Build-Overview)
+  * [Build on Red Hat/CentOS](https://github.com/aerospike/aerospike-client-c/wiki/Build-on-Red-Hat-CentOS)
+  * [Build on Debian/Ubuntu](https://github.com/aerospike/aerospike-client-c/wiki/Build-on-Debian-Ubuntu)
+  * [Build on Windows](https://github.com/aerospike/aerospike-client-c/wiki/Build-on-Windows)
+[Usage](https://github.com/aerospike/aerospike-client-c/wiki/libevent-Client-Usage)
+> * [Event-base Models](https://github.com/aerospike/aerospike-client-c/wiki/Event-base-Models)
+> * [Connecting](https://github.com/aerospike/aerospike-client-c/wiki/Connecting)
+> * [Key-Value-Store](https://github.com/aerospike/aerospike-client-c/wiki/KVS-Overview)
+> > [Writing Records](https://github.com/aerospike/aerospike-client-c/wiki/Writing-Records)
+> > [Reading Records](https://github.com/aerospike/aerospike-client-c/wiki/Reading-Records)
+> > [Deleting Records](https://github.com/aerospike/aerospike-client-c/wiki/Deleting-Records)
+> > [Batch Read Records](https://github.com/aerospike/aerospike-client-c/wiki/Batch-Read-Records)
+> > [Record Operations](https://github.com/aerospike/aerospike-client-c/wiki/Ops-Records)
+> * [Logging](https://github.com/aerospike/aerospike-client-c/wiki/Logging) 
