@@ -1,18 +1,13 @@
 
 # Introduction - libevent Client
 
-
-:::caution
-Aerospike deprecated our C libevent Client Library. Use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models.
-:::
+**Warning:** Aerospike deprecated our C libevent Client Library. Use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models.
 
 The Aerospike libevent client provides an asynchronous, non-blocking API to store and retrieve data from an Aerospike database cluster.
 
 The Aerospike libevent client is written in C, and uses the libevent library explicitly. It is only intended for use by applications already running libevent. The application must manage the libevent event bases, and must inform the client which event base to use for each database transaction.
 
-:::note
-The Aerospike libevent client only supports key-value functionality. It does not yet support scans, queries, user-defined-functions and other complex features.
-:::
+Note: The Aerospike libevent client only supports key-value functionality. It does not yet support scans, queries, user-defined-functions and other complex features.
 
 ## Why libevent?
 
@@ -37,5 +32,3 @@ It is certified against libevent2 version 2.0.21-stable, for the following platf
   - Windows 7
 
 #### [Getting Started](https://github.com/aerospike/aerospike-client-c/wiki/Getting-Started)
-
-
