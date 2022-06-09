@@ -31,4 +31,4 @@ Read the following topics to understand how to:
 - Connect to an Aerospike cluster
 - Read and write a single record
 
-#### [libevent Client Library](/usage/eventbase)
+#### [libevent Client Library](https://github.com/aerospike/aerospike-client-c/wiki/Event-base-Models)
