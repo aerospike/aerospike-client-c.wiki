@@ -1,4 +1,8 @@
 * [Event-base Models](https://github.com/aerospike/aerospike-client-c/wiki/Event-base-Models)
 * [Connecting](https://github.com/aerospike/aerospike-client-c/wiki/Connecting)
 * [Key Value Store](https://github.com/aerospike/aerospike-client-c/wiki/KVS-Overview)
-> * Writing Records
+> * [Writing Records](https://github.com/aerospike/aerospike-client-c/wiki/Writing-Records)
+* [Reading Records](https://github.com/aerospike/aerospike-client-c/wiki/Reading-Records)
+* [Deleting Records](https://github.com/aerospike/aerospike-client-c/wiki/Deleting-Records)
+* [Batch Read Records](https://github.com/aerospike/aerospike-client-c/wiki/Batch-Records)
+* [Record Operations]9https://github.com/aerospike/aerospike-client-c/wiki/Ops-Records)
