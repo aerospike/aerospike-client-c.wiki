@@ -1,9 +1,6 @@
 
 # Batch Read Records
 
-:::caution
-Aerospike deprecated our C libevent Client Library. Use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models.
-:::
 
 Use the Aerospike libevent client `ev2citrusleaf_get_many_digest()` API to retrieve multiple records in a single transaction.
 
