@@ -8,13 +8,13 @@ Aerospike C libevent Client Library has been deprecated,  use the standard **[C 
 
 Download and build the Aerospike libevent client library. The download package includes source code, header files, example files, and other resources.
 
-#### [Build libevent Client Library](/build/overview)
+#### [Build libevent Client Library](https://github.com/aerospike/aerospike-client-c/wiki/Build-Overview)
 
 ---
 
 ## Set Up Server
 
-#### [Install the Aerospike server.](https://aerospike.com/enterprise/download/server)
+#### [Install the Aerospike server](https://aerospike.com/enterprise/download/server)
 
 ---
 
