@@ -1,13 +1,9 @@
 # libevent Client Key Value Store
 
-https://developer.aerospike.com/client/libevent/usage/kvs/write
-
-https://developer.aerospike.com/client/libevent/usage/kvs/read
-
-https://developer.aerospike.com/client/libevent/usage/kvs/delete
-
-https://developer.aerospike.com/client/libevent/usage/kvs/batch
-
-https://developer.aerospike.com/client/libevent/usage/kvs/ops
+> * [Writing Records](https://github.com/aerospike/aerospike-client-c/wiki/Writing-Records)
+> * [Reading Records](https://github.com/aerospike/aerospike-client-c/wiki/Reading-Records)
+> * [Deleting Records](https://github.com/aerospike/aerospike-client-c/wiki/Deleting-Records)
+> * [Batch Read Records](https://github.com/aerospike/aerospike-client-c/wiki/Batch-Records)
+> * [Record Operations](https://github.com/aerospike/aerospike-client-c/wiki/Ops-Records)
 
 
