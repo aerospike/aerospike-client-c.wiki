@@ -12,7 +12,7 @@ add | Add an integer to the existing value of a bin. | Existing value must be in
 
 Read operations are performed after all other operations complete. The order of the non-read operations is as defined by the application.
 
-Although the Aerospike database server supports the append, prepend, and touch operations, they are not supported in this client.
+Note: Although the Aerospike database server supports the append, prepend, and touch operations, they are not supported in this client.
 
 
 ## Operation Specification
