@@ -2,10 +2,6 @@
 # Event-base Models
 
 
-:::caution
-Aerospike deprecated our C libevent Client Library. Use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models.
-:::
-
 The Aerospike libevent client API requires the application to specify the event base to return the transaction-completing callback.
 
 The Aerospike libevent library is a convenient high-performance platform for running event-based applications. The application sets up one or more event bases, which dispatch events on application request. Events are _callbacks_. Callbacks include socket writable and readable callbacks, timers, and signals. An event base runs an event loop in a dedicated thread, which makes the callbacks. The application then does all its work using callbacks.
