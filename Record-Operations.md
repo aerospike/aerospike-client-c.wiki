@@ -146,6 +146,4 @@ int result = ev2citrusleaf_operate_digest(cluster, my_namespace, &digest, ops, 4
 		NULL, 100, my_client_cb, NULL, my_event_base);
 ```
 
-:::note
-Use `ev2citrusleaf_operate_digest()`cautiously. `ev2citrusleaf_operate_digest()` lacks a `set` parameter, so **never use it to create records in the database**. Only use `ev2citrusleaf_operate_digest()` to modify existing records in a known set.
-:::
+Note: Use `ev2citrusleaf_operate_digest()`cautiously. `ev2citrusleaf_operate_digest()` lacks a `set` parameter, so **never use it to create records in the database**. Only use `ev2citrusleaf_operate_digest()` to modify existing records in a known set.
