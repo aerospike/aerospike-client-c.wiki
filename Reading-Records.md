@@ -7,7 +7,7 @@ Use the Aerospike libevent client APIs to retrieve data from an Aerospike databa
 
 This non-blocking call retrieves data from a record, and returns using the client callback. `ev2citrusleaf_get()` allows the application to read specific bins of a record.
 
-To read two bins of the record written in [Writing a Record](/client/libevent/usage/kvs/write):
+To read two bins of the record written in [Writing a Record](https://github.com/aerospike/aerospike-client-c/wiki/Writing-Records):
 
 ```cpp
 // Specify which bins to get.
