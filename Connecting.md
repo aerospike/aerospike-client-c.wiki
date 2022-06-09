@@ -14,9 +14,7 @@ cluster = ev2citrusleaf_cluster_create(mgr_base, NULL);
 
 To allow the client to use an internally created event base for cluster management, pass a NULL event base in `create`. This creates the internal thread and immediately starts the event base loop.
 
-:::note
-The internal event base is not available to the application.
-:::
+Note: The internal event base is not available to the application.
 
 ## Specifying the Cluster
 
