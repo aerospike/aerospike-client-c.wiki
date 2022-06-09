@@ -1,7 +1,8 @@
 
 # Introduction - libevent Client
 
-**Warning:** _Aerospike deprecated our C libevent Client Library. Use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models._
+**Warning:** _Aerospike libevent Client has been deprecated. Use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models._
+***
 
 The Aerospike libevent client provides an asynchronous, non-blocking API to store and retrieve data from an Aerospike database cluster.
 
