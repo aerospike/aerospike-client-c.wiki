@@ -23,7 +23,7 @@ Use `operate` calls to specify the operations for a transaction in `ev2citruslea
 enum ev2citrusleaf_operation_type { CL_OP_WRITE, CL_OP_READ, CL_OP_ADD };
 ```
 
-To specify the operations to increment two bins of the record written in [Writing a Record](/client/libevent/usage/kvs/write) and return the results:
+To specify the operations to increment two bins of the record written in [Writing a Record](https://github.com/aerospike/aerospike-client-c/wiki/Writing-Records) and return the results:
 
 ```cpp
 ev2citrusleaf_operation ops[4];
