@@ -1,4 +1,4 @@
-* Libevent Client
+* [Libevent Client](https://github.com/aerospike/aerospike-client-c/wiki)
 * [Getting Started](https://github.com/citrusleaf/developer-hub/wiki/Getting-Started)
 * Build
   * Build on Red Hat/CentOS
