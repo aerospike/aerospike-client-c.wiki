@@ -6,7 +6,7 @@ Use the Aerospike libevent Client API `ev2citrusleaf_delete()` function to remov
 
 ## Non-blocking Calls
 
-Use this non-blocking call to delete the record written in [Writing a Record](/usage/kvs/write):
+Use this non-blocking call to delete the record written in [Writing a Record](https://github.com/aerospike/aerospike-client-c/wiki/Writing-Records):
 
 ```cpp
 // Make the non-blocking delete call.
