@@ -1,10 +1,4 @@
-Record Operations
-description: Use the Aerospike libevent client to modify and read multiple records in a single transaction.
----
-
-:::caution
-Aerospike deprecated our C libevent Client Library. Please use the standard **[C Client](https://download.aerospike.com/download/client/c/)**, which supports asynchronous programming models.
-:::
+# Record Operations
 
 Use the Aerospike libevent client to modify and read multiple records in a single transaction (that is, _atomic_ modification).
 
@@ -16,13 +10,10 @@ write | Write a value to a bin. |
 read | Read the value of a bin. |
 add | Add an integer to the existing value of a bin. | Existing value must be integer.
 
-:::tip
 Read operations are performed after all other operations complete. The order of the non-read operations is as defined by the application.
-:::
 
-:::info
 Although the Aerospike database server supports the append, prepend, and touch operations, they are not supported in this client.
-:::
+
 
 ## Operation Specification
 
